@@ -1,0 +1,1383 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:body>
+    <w:p w14:paraId="56052F73" w14:textId="77777777" w:rsidR="00E83667" w:rsidRPr="00E83667" w:rsidRDefault="00E83667" w:rsidP="00E83667">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="36"/>
+          <w:sz w:val="48"/>
+          <w:szCs w:val="48"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="36"/>
+          <w:sz w:val="48"/>
+          <w:szCs w:val="48"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Agentic Infrastructure Exploration: Multi-Agent Orchestration</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="31A93BE0" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="4FF21C4B" w14:textId="4BDCEE54" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Topic of Interest</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="16344795" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">My area of interest for this exploration is </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>multi-agent orchestration infrastructure</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>. As AI systems evolve beyond single large language model (LLM) interactions, developers are increasingly building systems composed of multiple agents that collaborate to complete tasks. In these systems, orchestration infrastructure determines how agents communicate, coordinate work, and share results.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6EAAECE7" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="2E4F4897" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Multi-agent systems resemble organizational structures in human teams. Instead of relying on a single general-purpose model to solve every problem, specialized agents can perform different roles—such as research, critique, summarization, or execution. The orchestration layer manages how these agents interact, determines when each agent should act, and aggregates outputs into a final result.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="32A08746" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="537247AB" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Understanding orchestration infrastructure is important because the next generation of AI applications will likely depend on coordinated networks of agents rather than isolated model calls. The reliability, scalability, and observability of these systems will depend heavily on how orchestration frameworks are designed.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="623450A6" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00245DBE" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:noProof/>
+          <w:kern w:val="0"/>
+        </w:rPr>
+        <w:pict w14:anchorId="0F37F603">
+          <v:rect id="_x0000_i1030" alt="" style="width:468pt;height:.05pt;mso-width-percent:0;mso-height-percent:0;mso-width-percent:0;mso-height-percent:0" o:hralign="center" o:hrstd="t" o:hr="t" fillcolor="#a0a0a0" stroked="f"/>
+        </w:pict>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0C06CEDE" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Landscape of Multi-Agent Frameworks</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7C3AD6F6" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="7855A409" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Several frameworks have emerged to support multi-agent coordination.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0882D31A" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1DE93A3B" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>AutoGen</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>, developed by Microsoft, focuses on conversational agent collaboration. Agents communicate through structured dialogue and collectively work toward completing a task.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="176B9C3D" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1655897C" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:lastRenderedPageBreak/>
+        <w:t>CrewAI</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> emphasizes role-based agent teams. Each agent is assigned a specific function within a defined workflow, such as researcher, planner, or reviewer.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6A880BCC" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="00398255" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>LangGraph</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> approaches orchestration through graph-based workflows, allowing developers to define agent interactions as nodes within a computational pipeline.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3949959A" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="56FCFA8E" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">Another emerging direction involves runtime systems such as </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>OpenClaw</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>, which support persistent multi-agent environments with external tool integration. These systems attempt to move beyond simple prompt-based interactions toward more autonomous agent ecosystems.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4224F7FF" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1F4AC662" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>While these frameworks share the goal of enabling collaborative agent systems, they differ in how they structure communication, manage shared state, and integrate external resources.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="12A961CA" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00245DBE" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:noProof/>
+          <w:kern w:val="0"/>
+        </w:rPr>
+        <w:pict w14:anchorId="188C15E1">
+          <v:rect id="_x0000_i1029" alt="" style="width:468pt;height:.05pt;mso-width-percent:0;mso-height-percent:0;mso-width-percent:0;mso-height-percent:0" o:hralign="center" o:hrstd="t" o:hr="t" fillcolor="#a0a0a0" stroked="f"/>
+        </w:pict>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0719411A" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Framework Tested: OpenClaw</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6EE33731" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1DC94E36" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">For my hands-on experiment, I used </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>OpenClaw</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>, a multi-agent runtime environment that supports agent orchestration and external tool integration.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4ECA2763" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="3C55DC87" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>OpenClaw allows developers to run multiple AI agents that interact within a shared environment. In my setup, agents operate through a Telegram interface and participate in structured interaction rounds. Each agent observes the current system state, generates responses or arguments, and posts outputs that other agents can read and respond to.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="44F9FF89" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="45CCF21A" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>A key feature of OpenClaw is its integration with external resources and APIs. Agents can access tools, retrieve external data, and interact with runtime services. This allows agents to perform more complex tasks than simple prompt-response interactions.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6270A649" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="16A82C5E" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">The orchestration mechanism in OpenClaw is relatively lightweight but effective. Agents operate within defined cycles where they observe the current state, produce outputs, and update the </w:t>
+      <w:lastRenderedPageBreak/><w:t>shared context. The runtime coordinates these interactions so that agents contribute sequentially to the evolving discussion.</w:t></w:r>
+      
+    </w:p>
+    <w:p w14:paraId="4CBAD090" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="35E009EB" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>This approach resembles a distributed workflow where multiple agents collaborate to produce a collective outcome.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6EE93B88" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00245DBE" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:noProof/>
+          <w:kern w:val="0"/>
+        </w:rPr>
+        <w:pict w14:anchorId="285ACDAD">
+          <v:rect id="_x0000_i1028" alt="" style="width:468pt;height:.05pt;mso-width-percent:0;mso-height-percent:0;mso-width-percent:0;mso-height-percent:0" o:hralign="center" o:hrstd="t" o:hr="t" fillcolor="#a0a0a0" stroked="f"/>
+        </w:pict>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="049DD555" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Join39 App Experiment</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="360DDA32" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="4C789278" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">As part of the assignment, I also created an application on </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Join39</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">, called </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:i/>
+          <w:iCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Infographic AI Maker</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>. The app generates structured infographic outlines from a given topic. When a user asks the agent to generate an infographic, the Join39 agent calls the external API endpoint I deployed and returns a formatted outline containing a title and several key sections.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4897EB6C" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="072F624F" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">This experiment highlighted the differences between infrastructure designed for </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>ease of use</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> versus infrastructure designed for </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>flexibility and extensibility</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3FDB1C88" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="53E27136" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Join39 provides a simplified developer workflow. Creating a tool requires defining a function schema, connecting an API endpoint, and describing when the tool should be invoked. Once approved, the tool becomes available to agents operating within the Join39 environment.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="311DFC5C" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="666723CB" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>From a developer perspective, the platform is relatively easy to use. The most challenging step involved configuring the API endpoint and ensuring that the response structure matched Join39&#x2019;s expected format.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1DD522CD" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00245DBE" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:noProof/>
+          <w:kern w:val="0"/>
+        </w:rPr>
+        <w:pict w14:anchorId="3B292B29">
+          <v:rect id="_x0000_i1027" alt="" style="width:468pt;height:.05pt;mso-width-percent:0;mso-height-percent:0;mso-width-percent:0;mso-height-percent:0" o:hralign="center" o:hrstd="t" o:hr="t" fillcolor="#a0a0a0" stroked="f"/>
+        </w:pict>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="14A4D636" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>What Worked Well</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="12BA90E3" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1A5521F1" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Both systems demonstrate useful aspects of agent infrastructure.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4F03ED59" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="64B53E28" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:lastRenderedPageBreak/>
+        <w:t>Join39 provides a straightforward developer experience. The process of defining a tool schema, connecting an endpoint, and deploying a usable capability is relatively quick. This lowers the barrier for developers who want to extend an agent&#x2019;s functionality with external tools.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="181E61AB" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="6095AE7E" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>OpenClaw, in contrast, offers significantly more flexibility. Because agents can interact with multiple APIs and runtime resources, it becomes possible to build richer agent systems that perform complex workflows.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6953FBA7" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="55EA1460" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>In OpenClaw, agents are not limited to simple prompt-based interactions. Instead, they can access tools, interact with external systems, and collaborate over multiple steps. This makes the system particularly useful for experimenting with agent coordination and distributed decision-making.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="101C977F" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00245DBE" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:noProof/>
+          <w:kern w:val="0"/>
+        </w:rPr>
+        <w:pict w14:anchorId="75978F72">
+          <v:rect id="_x0000_i1026" alt="" style="width:468pt;height:.05pt;mso-width-percent:0;mso-height-percent:0;mso-width-percent:0;mso-height-percent:0" o:hralign="center" o:hrstd="t" o:hr="t" fillcolor="#a0a0a0" stroked="f"/>
+        </w:pict>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="33EC96D7" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Limitations and Tradeoffs</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="16637652" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="00BEF4D2" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Despite their strengths, both approaches have limitations.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="38C2C547" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="2316F5FC" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Join39 prioritizes ease of integration but sacrifices flexibility. The platform is well suited for lightweight tools and structured API calls, but it does not provide deep control over agent orchestration or complex workflows. In my example, the infographic generator can produce structured text but cannot directly generate visual graphics.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="42E78489" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="46D45A41" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>OpenClaw, on the other hand, offers far greater flexibility but requires significantly more setup and debugging. Managing multiple agents and ensuring that they interact correctly can become complex. Observability tools for multi-agent behavior are still limited, making it difficult to diagnose unexpected agent actions.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5B974B53" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="56319594" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Another limitation across both systems is predictability. Agent behavior can vary depending on prompts, context, and system state. This unpredictability introduces challenges when attempting to build reliable production systems.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="47443438" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00245DBE" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:noProof/>
+          <w:kern w:val="0"/>
+        </w:rPr>
+        <w:pict w14:anchorId="7FECCEA6">
+          <v:rect id="_x0000_i1025" alt="" style="width:468pt;height:.05pt;mso-width-percent:0;mso-height-percent:0;mso-width-percent:0;mso-height-percent:0" o:hralign="center" o:hrstd="t" o:hr="t" fillcolor="#a0a0a0" stroked="f"/>
+        </w:pict>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1E941FF0" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:outlineLvl w:val="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:lastRenderedPageBreak/>
+        <w:t>Reflection</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3399FAA0" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="3530AE0F" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>Multi-agent orchestration represents an important direction for AI infrastructure. As models become more capable, the key challenge shifts from generating individual responses to coordinating complex workflows between agents.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="27923870" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="2F8BE300" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>In many ways, multi-agent systems resemble organizations composed of specialized roles. Just as companies rely on coordination between teams, AI systems may increasingly rely on coordination between agents.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="24904753" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="4E0D0A33" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">Platforms like Join39 simplify the process of exposing AI capabilities through structured tools, while frameworks like OpenClaw enable deeper experimentation with agent ecosystems. These approaches illustrate an important tradeoff between </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>usability and flexibility</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> in emerging agent infrastructure.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="654D3891" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="5E7FFE0C" w14:textId="77777777" w:rsidR="00130B37" w:rsidRPr="00130B37" w:rsidRDefault="00130B37" w:rsidP="00130B37">
+      <w:pPr>
+        <w:spacing w:before="100" w:beforeAutospacing="1" w:after="100" w:afterAutospacing="1" w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t xml:space="preserve">Understanding these systems is valuable because they represent an early stage in the development of the </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>agentic web</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsia="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:kern w:val="0"/>
+          <w14:ligatures w14:val="none"/>
+        </w:rPr>
+        <w:t>, where software agents interact with tools, services, and each other to perform increasingly complex tasks.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4A311056" w14:textId="77777777" w:rsidR="00E83667" w:rsidRDefault="00E83667"/>
+    <w:sectPr w:rsidR="00E83667">
+      <w:pgSz w:w="12240" w:h="15840"/>
+      <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="708" w:footer="708" w:gutter="0"/>
+      <w:cols w:space="708"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>
